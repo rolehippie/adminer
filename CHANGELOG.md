@@ -1,5 +1,22 @@
 # Changelog
 
+## [7.1.0](https://github.com/rolehippie/adminer/compare/v7.0.1...v7.1.0) (2026-12-07)
+
+* automated readme update [skip ci] ([6dd15c2](https://github.com/rolehippie/adminer/commit/6dd15c2443159c9a17f224e5db121b898d5fb285))
+* automated release update [skip ci] ([8de88f2](https://github.com/rolehippie/adminer/commit/8de88f216f5ba14f6fc2a8cdbbbc93cc0aec9cdb))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#138](https://github.com/rolehippie/adminer/issues/138)) ([d46061b](https://github.com/rolehippie/adminer/commit/d46061b9f1a2ecb941d8424c0ab49e0b0d82b06f))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#137](https://github.com/rolehippie/adminer/issues/137)) ([d5efd2b](https://github.com/rolehippie/adminer/commit/d5efd2b768e106f042260e731c33c6a327115476))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#133](https://github.com/rolehippie/adminer/issues/133)) ([5a50bca](https://github.com/rolehippie/adminer/commit/5a50bca3d1eaffe0cb6b12a2ced5aa625e732e9b))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#134](https://github.com/rolehippie/adminer/issues/134)) ([8560365](https://github.com/rolehippie/adminer/commit/8560365c8845190f24cff904e56de6508dde2a04))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#135](https://github.com/rolehippie/adminer/issues/135)) ([8c447c5](https://github.com/rolehippie/adminer/commit/8c447c57a74a196126ef552dc56182cb0c78e31a))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#140](https://github.com/rolehippie/adminer/issues/140)) ([e401045](https://github.com/rolehippie/adminer/commit/e40104578deeffa4af0b36b61231fc1cfc715bc5))
+* **mise:** update dependency prek to v0.5.12 ([#136](https://github.com/rolehippie/adminer/issues/136)) ([24e644e](https://github.com/rolehippie/adminer/commit/24e644e867a4adfc592c4877cc4432bbf62e3069))
+* **mise:** update dependency prek to v0.6.0 ([#139](https://github.com/rolehippie/adminer/issues/139)) ([1f5b3f5](https://github.com/rolehippie/adminer/commit/1f5b3f5433872c55ad3e0c56f453bb46ee988fc2))
+* **patch:** update dependency vrana/adminer to v6.3.2 ([#141](https://github.com/rolehippie/adminer/issues/141)) ([888402a](https://github.com/rolehippie/adminer/commit/888402ad1e6bf4d9a334742558b7e26b7bd3108b))
+
 ## [7.0.1](https://github.com/rolehippie/adminer/compare/v7.0.0...v7.0.1) (2026-11-23)
 
 * automated readme update [skip ci] ([9f6b164](https://github.com/rolehippie/adminer/commit/9f6b1643bb930966f3ad16ae45c6f8ce10669aa5))
