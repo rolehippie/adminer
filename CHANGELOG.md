@@ -1,5 +1,14 @@
 # Changelog
 
+## [7.1.2](https://github.com/rolehippie/adminer/compare/v7.1.1...v7.1.2) (2026-12-28)
+
+* automated readme update [skip ci] ([9ba526d](https://github.com/rolehippie/adminer/commit/9ba526d59f3172daaf70c5d194d81ff74c2eea1c))
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.6.2 ([#144](https://github.com/rolehippie/adminer/issues/144)) ([77ac71c](https://github.com/rolehippie/adminer/commit/77ac71cdc1c8a8c97acf24f9e559fc3fd8b29ca4))
+* **patch:** update dependency vrana/adminer to v6.3.4 ([#145](https://github.com/rolehippie/adminer/issues/145)) ([9bfc54e](https://github.com/rolehippie/adminer/commit/9bfc54eeff7da06c82840962713785c4003ef4d5))
+
 ## [7.1.1](https://github.com/rolehippie/adminer/compare/v7.1.0...v7.1.1) (2026-12-21)
 
 * automated readme update [skip ci] ([fd89419](https://github.com/rolehippie/adminer/commit/fd894199dc92381784aada6b0185ed62b6321cd3))
