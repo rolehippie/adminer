@@ -249,7 +249,7 @@ Version of the release to install
 #### Default value
 
 ```YAML
-adminer_version: 6.3.4
+adminer_version: 6.3.5
 ```
 
 ## Discovered Tags
